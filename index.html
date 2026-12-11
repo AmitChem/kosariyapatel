@@ -1,0 +1,822 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>कोसरिया कनेक्ट | हमारा समाज, हमारी शक्ति</title>
+
+    <meta name="description" content="कोसरिया पटेल मरार कनेक्ट - समाज के जुड़ाव, शिक्षा, जागरूकता, सशक्तिकरण और सामाजिक विकास का डिजिटल मंच।">
+
+    <style>
+
+        /* GENERAL SETTINGS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Noto Sans Devanagari", "Mangal", sans-serif;
+            line-height: 1.8;
+            color: #26332e;
+            background: #f5f8f6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            background: #163b32;
+            color: white;
+            padding: 18px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #f6c85f;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            background: linear-gradient(135deg, #163b32, #28735a);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            color: #f6d47b;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #f6d47b;
+            color: #163b32;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 65px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #205b45;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 35px;
+            color: #64736b;
+        }
+
+        /* VISION */
+
+        .vision-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        .vision-box h3 {
+            color: #28735a;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        /* FIVE PILLARS */
+
+        .pillar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+        }
+
+        .pillar-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border-top: 5px solid #28735a;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .pillar-card h3 {
+            color: #205b45;
+            margin-bottom: 12px;
+            font-size: 21px;
+        }
+
+        .pillar-card ul {
+            padding-left: 22px;
+        }
+
+        .pillar-card li {
+            margin-bottom: 7px;
+        }
+
+        .pillar-icon {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        /* DEVELOPMENT JOURNEY */
+
+        .journey {
+            background: #e8f2ec;
+            text-align: center;
+        }
+
+        .journey-step {
+            background: white;
+            padding: 15px;
+            margin: 12px auto;
+            max-width: 550px;
+            border-radius: 8px;
+            color: #205b45;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .arrow {
+            font-size: 25px;
+            color: #28735a;
+        }
+
+        .nation {
+            background: #205b45;
+            color: white;
+        }
+
+        /* MENTORSHIP */
+
+        .mentorship {
+            background: white;
+        }
+
+        .mentorship-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .mentorship-content ul {
+            padding-left: 25px;
+            margin-top: 20px;
+        }
+
+        .mentorship-content li {
+            margin-bottom: 12px;
+        }
+
+        /* PRINCIPLES */
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .principle {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        .principle h3 {
+            color: #205b45;
+            margin-bottom: 10px;
+        }
+
+        /* INSPIRATION */
+
+        .inspiration {
+            background: #163b32;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .inspiration h2 {
+            color: #f6d47b;
+            margin-bottom: 20px;
+        }
+
+        .inspiration p {
+            font-size: 23px;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #102b24;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            .header-content {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero {
+                padding: 60px 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero h2 {
+                font-size: 20px;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+
+            .vision-box {
+                padding: 22px;
+            }
+
+        }
+        .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 65px;
+    height: 75px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+      
+    <div class="container header-content">
+
+        <div class="brand">
+            <img src="images/Sakambri_devi.jpg"
+                 alt="माँ शाकंभरी">
+
+            <div class="logo">कोसरिया कनेक्ट</div>
+        </div>
+
+        <nav>
+            <a href="#home">मुख्य पृष्ठ</a>
+            <a href="#vision">हमारा दृष्टिकोण</a>
+            <a href="#history">समाज का इतिहास</a>
+            <a href="#pillars">प्रमुख स्तंभ</a>
+            <a href="#journey">विकास यात्रा</a>
+            <a href="#guidance">मार्गदर्शन</a>
+            <a href="#contact">संपर्क</a>
+        </nav>
+
+    </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <h1>कोसरिया कनेक्ट</h1>
+
+            <h2>
+                हमारा समाज, हमारी शक्ति;
+                हमारा योगदान, राष्ट्र की प्रगति।
+            </h2>
+
+            <p>
+                जुड़ें • जागरूक बनें • आगे बढ़ें • योगदान दें
+            </p>
+
+            <p style="margin-top:20px;">
+
+                कोसरिया पटेल मरार समाज के प्रत्येक सदस्य
+                को शिक्षा, ज्ञान, अवसर और सामाजिक
+                उत्तरदायित्व के माध्यम से सशक्त बनाने की
+                एक सामूहिक पहल।
+
+            </p>
+
+            <a href="#vision" class="hero-button">
+                हमारी विचारधारा जानें
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISION SECTION -->
+
+    <section id="vision">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                हमारा दृष्टिकोण (Vision)
+            </h2>
+
+            <div class="vision-box">
+
+                <h3>एक सशक्त समाज, एक बेहतर भविष्य</h3>
+
+                <p>
+
+                    कोसरिया मरार समाज के प्रत्येक सदस्य
+                    को आपस में जोड़ना, शिक्षित करना,
+                    सशक्त बनाना और उत्कृष्टता प्राप्त करने
+                    के लिए प्रेरित करना, ताकि वे अपने
+                    परिवार, समाज, क्षेत्र और राष्ट्र के
+                    विकास में सार्थक योगदान दे सकें।
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FIVE PILLARS -->
+
+    <section id="pillars">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                कोसरिया कनेक्ट के पाँच प्रमुख स्तंभ
+            </h2>
+
+            <p class="section-description">
+
+                हमारा उद्देश्य केवल समाज को जोड़ना नहीं,
+                बल्कि ज्ञान, जागरूकता और अवसरों के माध्यम
+                से सामूहिक प्रगति को प्रोत्साहित करना है।
+
+            </p>
+
+            <div class="pillar-grid">
+
+
+                <!-- PILLAR 1 -->
+
+                <div class="pillar-card">
+
+                    <div class="pillar-icon">🤝</div>
+
+                    <h3>1. जुड़ाव (Connect)</h3>
+
+                    <ul>
+                        <li>विवाह परिचय एवं वैवाहिक संबंध</li>
+                        <li>परिवार एवं समाज की सदस्य निर्देशिका</li>
+                        <li>सामाजिक कार्यक्रम एवं आयोजन</li>
+                        <li>देश-विदेश में रहने वाले समाज के लोगों को जोड़ना</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- PILLAR 2 -->
+
+                <div class="pillar-card">
+
+                    <div class="pillar-icon">📚</div>
+
+                    <h3>2. शिक्षा एवं जागरूकता</h3>
+
+                    <ul>
+                        <li>सरकारी योजनाओं एवं सुविधाओं की जानकारी</li>
+                        <li><a href="scholarships.html">शैक्षणिक छात्रवृत्तियाँ</a></li>
+                        <li>प्रतियोगी परीक्षाओं की मार्गदर्शिका</li>
+                        <li>कानूनी, वित्तीय एवं डिजिटल साक्षरता</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- PILLAR 3 -->
+
+                <div class="pillar-card">
+
+                    <div class="pillar-icon">🚀</div>
+
+                    <h3>3. सशक्तिकरण (Empower)</h3>
+
+                    <ul>
+                        <li>महिला सशक्तिकरण</li>
+                        <li>युवा विकास</li>
+                        <li>करियर मार्गदर्शन</li>
+                        <li><a href="kisan-sashaktikaran.html">किसान सशक्तिकरण</a></li>
+                        <li><a href="career counselling.html">रोजगार के अवसर</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- PILLAR 4 -->
+
+                <div class="pillar-card">
+
+                    <div class="pillar-icon">🏆</div>
+
+                    <h3>4. प्रेरणा (Inspire)</h3>
+
+                    <ul>
+                        <li>केंद्र सरकार एवं राज्य सरकार के मंत्रीगण</li>
+                        <li>केंद्र एवं राज्य के प्रशासनिक अधिकारी, वैज्ञानिक एवं चिकित्सक</li>
+                        <li>शिक्षाविद् एवं उद्यमी</li>
+                        <li>सफलता की प्रेरणादायक कहानियाँ</li>
+                        <li>अनुभवी व्यक्तियों द्वारा मार्गदर्शन</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- PILLAR 5 -->
+
+                <div class="pillar-card">
+
+                    <div class="pillar-icon">🌱</div>
+
+                    <h3>5. सामाजिक योगदान (Contribute)</h3>
+
+                    <ul>
+                        <li>ग्राम एवं क्षेत्रीय विकास</li>
+                        <li>शिक्षा एवं स्वास्थ्य संबंधी सहायता</li>
+                        <li>पर्यावरण संरक्षण</li>
+                        <li>स्वयंसेवा</li>
+                        <li>सामाजिक उत्तरदायित्व</li>
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DEVELOPMENT JOURNEY -->
+
+    <section class="journey" id="development">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                विकास की हमारी सामूहिक यात्रा
+            </h2>
+
+            <p class="section-description">
+
+                हमारा विश्वास है कि एक बेहतर समाज का निर्माण
+                प्रत्येक व्यक्ति के विकास से प्रारंभ होता है।
+
+            </p>
+
+            <div class="journey-step">
+                व्यक्ति का विकास
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="journey-step">
+                परिवार का विकास
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="journey-step">
+                समाज का विकास
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="journey-step">
+                क्षेत्र का विकास
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="journey-step nation">
+                राष्ट्र का विकास
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENTORSHIP SECTION -->
+
+    <section class="mentorship" id="mentorship">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                सामुदायिक ज्ञान एवं मार्गदर्शन केंद्र
+            </h2>
+
+            <p class="section-description">
+
+                ज्ञान, अनुभव और मार्गदर्शन के माध्यम से
+                अगली पीढ़ी के भविष्य को बेहतर बनाना।
+
+            </p>
+
+            <div class="mentorship-content">
+
+                <h3>
+                    प्रत्येक विद्यार्थी को मिले सही मार्गदर्शन का अवसर
+                </h3>
+
+                <p>
+
+                    किसी छोटे गाँव का विद्यार्थी डॉक्टर,
+                    वैज्ञानिक, प्रशासनिक अधिकारी या उद्यमी
+                    बनने का सपना देखता है।
+
+                    कोसरिया कनेक्ट का उद्देश्य ऐसे विद्यार्थियों
+                    को सही अवसरों और अनुभवी मार्गदर्शकों से
+                    जोड़ना है।
+
+                </p>
+
+                <ul>
+
+                    <li>
+                        समाज के अनुभवी एवं सफल व्यक्तियों से जुड़ाव।
+                    </li>
+
+                    <li>
+                        छात्रवृत्तियों एवं शैक्षणिक अवसरों की जानकारी।
+                    </li>
+
+                    <li>
+                        करियर एवं प्रतियोगी परीक्षाओं का मार्गदर्शन।
+                    </li>
+
+                    <li>
+                        सरकारी नौकरियों एवं रोजगार की जानकारी।
+                    </li>
+
+                    <li>
+                        अनुभवी पेशेवरों से व्यक्तिगत मार्गदर्शन।
+                    </li>
+
+                    <li>
+                        ज्ञान एवं अनुभव का स्वैच्छिक आदान-प्रदान।
+                    </li>
+
+                </ul>
+
+                <p style="margin-top:20px;">
+
+                    हमारा लक्ष्य एक ऐसा ज्ञान नेटवर्क विकसित करना है,
+                    जहाँ समाज का प्रत्येक योग्य एवं अनुभवी व्यक्ति
+                    नई पीढ़ी के विकास में अपना योगदान दे सके।
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- THREE PRINCIPLES -->
+
+    <section id="principles">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                हमारी विकास यात्रा के तीन मूल सिद्धांत
+            </h2>
+
+            <div class="principles-grid">
+
+                <div class="principle">
+
+                    <h3>1. जानकारी से जागरूकता</h3>
+
+                    <p>
+
+                        लोगों को केवल जानकारी उपलब्ध कराना
+                        पर्याप्त नहीं है। उन्हें अवसरों को समझने,
+                        सही निर्णय लेने और अपने अधिकारों एवं
+                        कर्तव्यों के प्रति जागरूक बनाना भी आवश्यक है।
+
+                    </p>
+
+                </div>
+
+
+                <div class="principle">
+
+                    <h3>2. उपलब्धियों से प्रेरणा</h3>
+
+                    <p>
+
+                        समाज के सफल एवं प्रतिभाशाली व्यक्तियों
+                        की उपलब्धियों और जीवन यात्रा को सामने
+                        लाना, ताकि अन्य लोग भी उनसे प्रेरणा लेकर
+                        आगे बढ़ सकें।
+
+                    </p>
+
+                </div>
+
+
+                <div class="principle">
+
+                    <h3>3. पहचान से सामाजिक उत्तरदायित्व</h3>
+
+                    <p>
+
+                        सामाजिक पहचान को केवल परिचय तक
+                        सीमित न रखते हुए, उसे सामाजिक
+                        जिम्मेदारी, सहयोग और राष्ट्र निर्माण
+                        का माध्यम बनाना।
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INSPIRATION SECTION -->
+
+    <section class="inspiration">
+
+        <div class="container">
+
+            <h2>हमारी प्रेरणा, हमारा संकल्प</h2>
+
+            <p>
+
+                अपनी सफलता को केवल अपनी उपलब्धि मत बनाइए,
+                उसे समाज की प्रगति का माध्यम बनाइए।
+
+            </p>
+
+            <br>
+
+            <p style="font-size:18px;">
+
+                आइए, एक ऐसे समाज के निर्माण में योगदान दें,
+                जहाँ प्रत्येक व्यक्ति को आगे बढ़ने का अवसर मिले
+                और प्रत्येक उपलब्धि सामूहिक विकास का माध्यम बने।
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <h2>कोसरिया कनेक्ट</h2>
+
+        <p>
+            हमारा समाज, हमारी शक्ति;
+            हमारा योगदान, राष्ट्र की प्रगति।
+        </p>
+
+        <p>
+            जुड़ें • जागरूक बनें • आगे बढ़ें • योगदान दें
+        </p>
+
+        <br>
+
+        <p>
+            © 2026 Kosariya patel marar Connect.
+            सर्वाधिकार सुरक्षित।
+        </p>
+
+        <p>
+            एक बेहतर भविष्य के लिए सामूहिक पहल।
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

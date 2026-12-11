@@ -1,0 +1,11 @@
+
+void main() {
+  String appName = "Kosariya Connect";
+  int minimumAge = 21;
+  int maximumAge = 40;
+
+  print(appName);
+  print("Eligible age range:");
+  print(minimumAge);
+  print(maximumAge);
+}
