@@ -1,0 +1,84 @@
+
+<hr>
+
+<h2>समाज के पंजीकृत सदस्य</h2>
+
+<input
+  type="text"
+  id="memberSearch"
+  placeholder="नाम या जिला खोजें..."
+>
+
+<p id="memberCount">सदस्य सूची लोड हो रही है...</p>
+
+<div id="memberDirectory"></div>
+
+<script>
+async function loadMembers() {
+    const directory =
+        document.getElementById("memberDirectory");
+
+    const { data, error } = await db
+        .from("registrations")
+        .select("id, full_name, district, education, occupation, created_at")
+        .order("full_name", { ascending: true });
+
+    if (error) {
+        directory.textContent = "सदस्य सूची लोड नहीं हो सकी।";
+        console.error(error);
+        return;
+    }
+
+    const search = document.getElementById("memberSearch");
+    const count = document.getElementById("memberCount");
+
+    function displayMembers() {
+        const term = search.value.trim().toLowerCase();
+
+        const filtered = data.filter(member =>
+            (member.full_name || "").toLowerCase().includes(term) ||
+            (member.district || "").toLowerCase().includes(term)
+        );
+
+        count.textContent =
+            "कुल पंजीकृत सदस्य: " + data.length +
+            " | प्रदर्शित: " + filtered.length;
+
+        directory.replaceChildren();
+
+        if (filtered.length === 0) {
+            directory.textContent = "कोई सदस्य नहीं मिला।";
+            return;
+        }
+
+        filtered.forEach(member => {
+            const card = document.createElement("div");
+            card.style.cssText =
+                "background:#f5f5f5;padding:14px;margin:10px 0;border-radius:8px;";
+
+            const name = document.createElement("h3");
+            name.textContent = member.full_name;
+
+            const district = document.createElement("p");
+            district.textContent =
+                "जिला: " + (member.district || "उपलब्ध नहीं");
+
+            const education = document.createElement("p");
+            education.textContent =
+                "शिक्षा: " + (member.education || "उपलब्ध नहीं");
+
+            const occupation = document.createElement("p");
+            occupation.textContent =
+                "व्यवसाय: " + (member.occupation || "उपलब्ध नहीं");
+
+            card.append(name, district, education, occupation);
+            directory.appendChild(card);
+        });
+    }
+
+    search.addEventListener("input", displayMembers);
+    displayMembers();
+}
+
+loadMembers();
+</script>
