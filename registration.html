@@ -23,12 +23,16 @@ async function loadMembers() {
         .select("id, full_name, district, education, occupation, created_at")
         .order("full_name", { ascending: true });
 
-    if (error) {
-        directory.textContent = "सदस्य सूची लोड नहीं हो सकी।";
-        console.error(error);
-        return;
-    }
+   if (error) {
+    message.textContent = "Registration failed. Please try again.";
+    console.error(error);
+} else {
+    message.textContent = "पंजीकरण सफल रहा!";
 
+    await loadMembers();
+
+    document.getElementById("registrationForm").reset();
+}
     const search = document.getElementById("memberSearch");
     const count = document.getElementById("memberCount");
 
